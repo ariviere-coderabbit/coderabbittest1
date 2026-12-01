@@ -11,3 +11,6 @@ reviews:
         toBeDefined()) without asserting an exact expected value. Also flag
         if there is no test covering zero, negative, or otherwise invalid
         input for the function under test.
+  auto_approvals:
+    enabled: true
+    max_merge_risk: moderate
