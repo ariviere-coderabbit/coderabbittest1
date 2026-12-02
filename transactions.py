@@ -98,7 +98,8 @@ def validate_transaction(tx: dict) -> dict:
 
         if not isinstance(currency, str):
             raise Exception(f"Currency must be a string: {currency!r}")
-        if currency.strip().upper() not in VALID_CURRENCIES:
+        normalized_currency = currency.strip().upper()
+        if normalized_currency not in VALID_CURRENCIES:
             raise Exception(f"Unsupported currency: {currency!r}")
 
     except Exception as e:
