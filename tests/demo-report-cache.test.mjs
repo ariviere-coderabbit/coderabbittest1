@@ -28,7 +28,7 @@ test("serves an authenticated tenant report only to a principal with permission"
   const principal = { tenantId: "studio", permissions: ["reports:read"] };
   const allowed = await requestReport(principal);
   assert.equal(allowed.status, 200);
-  assert.equal(allowed.headers["Cache-Control"], "private");
+  assert.equal(allowed.headers["Cache-Control"], "private, no-store");
   assert.deepEqual(JSON.parse(allowed.body), { name: "Studio report" });
 
   assert.equal((await requestReport(null)).status, 401);

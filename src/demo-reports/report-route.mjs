@@ -15,6 +15,6 @@ export async function handleReport(request, response, { authenticate, reports, r
 
   response.writeHead(200, {
     "Content-Type": "application/json; charset=utf-8",
-    "Cache-Control": "private",
+    "Cache-Control": "private, no-store",
   }).end(JSON.stringify(report));
 }
