@@ -4,6 +4,9 @@ reviews:
   #   - "!vendor/**"
   auto_review:
     auto_incremental_review: false
+    base_branches:
+      - test/ent-1008-control-base
+      - test/ent-1008-limit-base
   path_instructions:
     - path: "tests/**"
       instructions: >
@@ -14,3 +17,4 @@ reviews:
   auto_approvals:
     enabled: true
     max_merge_risk: moderate
+    max_security_risk: low
